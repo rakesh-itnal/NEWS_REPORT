@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Latest News</title>
+</head>
+
+<body>
+
+<h1>Latest News</h1>
+
+{% for article in articles %}
+
+<div>
+
+<img src="{{ article.image }}" width="300">
+
+<h2>{{ article.title }}</h2>
+
+<p>{{ article.description }}</p>
+
+<a href="{{ article.url }}">Read more</a>
+
+<hr>
+
+</div>
+
+{% endfor %}
+
+</body>
+
+</html>
