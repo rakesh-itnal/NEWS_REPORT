@@ -1,0 +1,5 @@
+news/templates/index.html
+news/config.py
+_pycache_/
+*.pyc
+.env
